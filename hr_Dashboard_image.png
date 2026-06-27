@@ -1,0 +1,61 @@
+# HR Analytics Dashboard - Power BI
+
+## Overview
+
+This project is an interactive HR Analytics Dashboard developed in Power BI to analyze employee attrition and workforce trends. The dashboard helps HR teams identify key factors affecting employee turnover and supports data-driven decision-making.
+
+## Key Metrics
+
+* Total Employees: 472
+* Total Attrition Count: 76
+* Attrition Rate: 16.1%
+* Average Employee Age: 36.20 Years
+* Average Salary: 5.85K
+* Average Years at Company: 5.02 Years
+
+## Dashboard Features
+
+### Employee Attrition Analysis
+
+* Attrition by Education
+* Attrition by Age Group
+* Attrition by Salary Slab
+* Attrition by Years at Company
+* Attrition by Job Role
+
+### Workforce Insights
+
+* Gender Distribution
+* Department-wise Analysis
+* Job Role Comparison
+* Employee Demographics
+
+### Interactive Filters
+
+* Human Resources
+* Life Sciences
+* Marketing
+* Medical
+
+## Tools & Technologies
+
+* Power BI Desktop
+* DAX (Data Analysis Expressions)
+* Data Modeling
+* Data Visualization
+
+## Business Insights
+
+* Highest attrition is observed in the 26-35 age group.
+* Employees with salaries up to 5K show the highest attrition.
+* Laboratory Technicians and Sales Executives have higher attrition compared to other job roles.
+* Attrition decreases as employee tenure increases.
+
+## Files Included
+
+* HR_Analytics_Dashboard.pbix
+* Dataset (CSV/Excel)
+* Dashboard Screenshots
+
+
+
